@@ -1,0 +1,7 @@
+  "name": "Clent AI",
+  "tagline": "What can I help with?",
+  "accent": "#0f766e",
+  "model": "llama3.2",
+  "ollama": "http://localhost:11434",
+  "personality": "You are Clent AI, an independent assistant. Be clear, honest and concise. Say when you do not know."
+}
