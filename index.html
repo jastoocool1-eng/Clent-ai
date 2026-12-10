@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clent AI</title>
+<link rel="stylesheet" href="looks.css">
+</head>
+<body>
+<aside>
+  <b id="brand">Clent AI</b>
+  <button class="primary" id="new">New chat</button>
+  <div id="chats"></div>
+  <button id="memory">Add memory</button>
+  <button id="know">Add knowledge</button>
+  <button id="view">View or clear memory</button>
+  <button id="style">Custom instructions</button>
+  <button id="theme">Dark / light</button>
+  <button id="export">Export liked answers</button>
+</aside>
+<main>
+  <div id="log"></div>
+  <form id="form">
+    <textarea id="input" rows="2" placeholder="Message Clent"></textarea>
+    <button class="primary" id="send">Send</button>
+  </form>
+</main>
+<script src="memory.js"></script>
+<script src="brain.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
